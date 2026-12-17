@@ -1,0 +1,16 @@
+{
+  "name": "CLINICA AMOR SAUDE JOAO PESSOA SUL LTDA — Amor Saúde João Pessoa Sul",
+  "short_name": "CLINICA AMOR SAUDE JOAO PESSOA SUL LTDA",
+  "description": "A Amor Saúde é a maior rede de clínicas populares do Brasil, fundada em 2017 com o objetivo de democratizar o acesso a atendimento médico e odontológico de qualidade a preços acessíveis. A empresa surgiu como solução para as famílias que enfrentavam dificuldades em obter cuidados médicos de qualidade, considerando os altos custos dos planos de saúde convencionais, as longas filas do SUS e os valores elevados das consultas particulares.​\r\n\r\nA missão da Amor Saúde é cuidar com amor da saúde de todos, oferecendo serviço de qualidade a preços acessíveis, e sua visão é ser reconhecida no Brasil e no mundo por possibilizar o acesso aos serviços de saúde com qualidade onde e quando o paciente precisar. O diferencial da empresa está no modelo de administração solidária, focado em atender as necessidades do cliente sem se preocupar primariamente com lucro, mas em cumprir sua proposta de levar saúde de qualidade com preços acessíveis.​​\r\n\r\nA empresa oferece atendimento humanizado, ágil e sem burocracia, reunindo profissionais qualificados da Medicina e da Odontologia para atender em um único espaço consultas, procedimentos e uma vasta gama de exames. Em João Pessoa, a Amor Saúde possui unidades que atendem a população com a mesma excelência em qualidade e valores acessíveis oferecidos nas outras regiões do país.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#B3E7ED",
+  "theme_color": "#FFFFFF",
+  "icons": [
+    {
+      "src": "logo-1762794136054.png",
+      "sizes": "225x225",
+      "type": "image/png"
+    }
+  ]
+}
